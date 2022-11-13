@@ -8,4 +8,8 @@ This project is about learning the ideas connected with a neural network, geneti
 ### 2.2. GUI:
 ### 2.3. Player Interface:
 ### 2.4. Neural Network:
-### 2.5. Use of NN:
+Neural Network in this case will be convolutional network, with 1 convolutional layers, 1 pooling layers and 2 hidden fully connected layers. We didn't use any external library to implement it. We decided to do so for educational reason. The implementation of it, is in directory RobalProject/AI/NN.py. 
+
+The general Idea of this segment of the program is to create a artificial players brain, that could evaluate given position and after that decide if given move is good enough to try to play it.
+
+### 2.5. Use of NN: 
